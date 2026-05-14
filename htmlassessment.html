@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HTML and CSS practice assignment." />
+  <meta name="keywords" content="HTML, CSS, web development" />
+  <meta name="author" content="Student" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="HTML + CSS Practice" />
+  <meta property="og:description" content="HTML and CSS practice page." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://example.com/assignment" />
+  <title>HTML + CSS Practice</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding-bottom: 50px;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .grid-cell {
+      display: inline-block;
+      width: 30%;
+      border: 1px solid black;
+      padding: 10px;
+      vertical-align: top;
+      box-sizing: border-box;
+    }
+
+    .box {
+      background: lightblue;
+      display: inline-block;
+      width: 80px;
+      height: 40px;
+      font-size: 10px;
+    }
+
+    .pos-container {
+      position: relative;
+      border: 1px solid black;
+      height: 200px;
+    }
+
+    .pos-sticky-scroll {
+      height: 60px;
+      overflow-y: scroll;
+      border: 1px solid gray;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #333;
+      color: white;
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#task1">HTML Tags</a>
+    <a href="#task2">SEO</a>
+    <a href="#task3">Grid</a>
+    <a href="#task4">Box Model</a>
+    <a href="#task5">Font Sizes</a>
+    <a href="#task6">Positioning</a>
+  </nav>
+
+  <main>
+
+    <h1>HTML + CSS Practice</h1>
+
+    <section id="task1">
+      <h2>1. 10 Most Useful HTML Tags</h2>
+      <ol>
+        <li>&lt;div&gt; — generic block container for grouping and layout</li>
+        <li>&lt;span&gt; — generic inline container for styling text</li>
+        <li>&lt;a&gt; — links and navigation</li>
+        <li>&lt;img&gt; — embed images</li>
+        <li>&lt;input&gt; — form fields (text, checkbox, radio, etc.)</li>
+        <li>&lt;button&gt; — clickable actions</li>
+        <li>&lt;ul&gt; / &lt;li&gt; — unordered list and list items</li>
+        <li>&lt;p&gt; — paragraph of text</li>
+        <li>&lt;form&gt; — wraps form inputs for submission</li>
+        <li>&lt;section&gt; — groups thematically related content</li>
+      </ol>
+    </section>
+
+    <section id="task2">
+      <h2>2. Important SEO Header Tags</h2>
+      <ul>
+        <li>&lt;title&gt; — shown as the clickable link in search results; most important SEO tag</li>
+        <li>&lt;meta name="description"&gt; — the snippet text shown under the title in search results</li>
+        <li>&lt;meta name="robots"&gt; — tells search crawlers whether to index the page or follow links</li>
+        <li>&lt;meta name="keywords"&gt; — keywords related to the page content</li>
+        <li>&lt;link rel="canonical"&gt; — tells search engines the preferred URL; avoids duplicate content penalties</li>
+        <li>&lt;meta property="og:title"&gt; — controls the title when the page is shared on social media</li>
+        <li>&lt;meta property="og:description"&gt; — controls the description on social media previews</li>
+        <li>&lt;meta name="viewport"&gt; — enables responsive layout; required for Google's mobile-first indexing</li>
+        <li>&lt;html lang="en"&gt; — declares the page language so search engines serve it to the right audience</li>
+        <li>&lt;h1&gt; to &lt;h6&gt; — heading tags that signal topic structure and keyword importance to crawlers</li>
+      </ul>
+    </section>
+
+    <section id="task3">
+      <h2>3. 3x3 Grid (divs and spans only, no table, no CSS layout)</h2>
+      <div>
+        <span class="grid-cell">Row 1, Col 1</span><span class="grid-cell">Row 1, Col 2</span><span class="grid-cell">Row 1, Col 3</span>
+      </div>
+      <div>
+        <span class="grid-cell">Row 2, Col 1</span><span class="grid-cell">Row 2, Col 2</span><span class="grid-cell">Row 2, Col 3</span>
+      </div>
+      <div>
+        <span class="grid-cell">Row 3, Col 1</span><span class="grid-cell">Row 3, Col 2</span><span class="grid-cell">Row 3, Col 3</span>
+      </div>
+    </section>
+
+    <sect
